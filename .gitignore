@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.out
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Compiled C++
+*.o
+*.a
+*.dylib
+*.so
+!core/libresonance.dylib  # Keep the compiled kernel
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Large model files (not in repo)
+*.gguf
+*.bin
+*.safetensors
+models/
+ollama/
+
+# User-specific data
+archive/iroh_blob_store/*
+!archive/iroh_blob_store/.gitkeep
+
+# Secrets
+.env
+*.key
+*.pem
+*.gpg
+secrets/
