@@ -1,0 +1,56 @@
+{
+  "file_analyzer": {
+    "tool_name": "file_analyzer",
+    "m_a_score": 1.77260846333171,
+    "challenges": [
+      {
+        "name": "Speed Demon",
+        "description": "Analyze 10 projects in < 30 seconds",
+        "difficulty": 2,
+        "objective_metric": "speed_ratio",
+        "target_value": 0.3,
+        "completed": true,
+        "best_score": 0.0
+      },
+      {
+        "name": "Pattern Hunter",
+        "description": "Identify 3 novel patterns in legacy code",
+        "difficulty": 3,
+        "objective_metric": "creativity_score",
+        "target_value": 0.75,
+        "completed": false,
+        "best_score": 0.0
+      },
+      {
+        "name": "Edge Case Master",
+        "description": "Handle corrupt files, symlinks, binary data",
+        "difficulty": 4,
+        "objective_metric": "edge_case_rate",
+        "target_value": 0.9,
+        "completed": false,
+        "best_score": 0.0
+      },
+      {
+        "name": "Documentation Sage",
+        "description": "Generate excellent architecture documentation",
+        "difficulty": 3,
+        "objective_metric": "teaching_quality",
+        "target_value": 0.85,
+        "completed": false,
+        "best_score": 0.0
+      },
+      {
+        "name": "Innovation Engine",
+        "description": "Suggest 5 architectural improvements",
+        "difficulty": 5,
+        "objective_metric": "innovation_count",
+        "target_value": 5.0,
+        "completed": false,
+        "best_score": 0.0
+      }
+    ],
+    "unlocked": true,
+    "total_uses": 1,
+    "last_used": "2026-01-04T14:18:09.172019"
+  }
+}

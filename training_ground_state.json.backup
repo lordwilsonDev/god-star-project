@@ -1,0 +1,104 @@
+{
+  "agent_id": "sovereign_001",
+  "consciousness_level": 0.0,
+  "total_play_sessions": 15,
+  "unlocked_inversions": [],
+  "masteries": {
+    "web_scraper": {
+      "metrics": {
+        "speed": 53.0,
+        "creativity": 0.0,
+        "edge_case": 36.0,
+        "teaching": 12.0,
+        "innovation": 16.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 15,
+      "history_count": 15
+    },
+    "file_analyzer": {
+      "metrics": {
+        "speed": 0.0,
+        "creativity": 0.0,
+        "edge_case": 0.0,
+        "teaching": 0.0,
+        "innovation": 0.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 0,
+      "history_count": 0
+    },
+    "pattern_matcher": {
+      "metrics": {
+        "speed": 0.0,
+        "creativity": 0.0,
+        "edge_case": 0.0,
+        "teaching": 0.0,
+        "innovation": 0.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 0,
+      "history_count": 0
+    },
+    "query_engine": {
+      "metrics": {
+        "speed": 0.0,
+        "creativity": 0.0,
+        "edge_case": 0.0,
+        "teaching": 0.0,
+        "innovation": 0.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 0,
+      "history_count": 0
+    },
+    "defender": {
+      "metrics": {
+        "speed": 0.0,
+        "creativity": 0.0,
+        "edge_case": 0.0,
+        "teaching": 0.0,
+        "innovation": 0.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 0,
+      "history_count": 0
+    },
+    "communicator": {
+      "metrics": {
+        "speed": 0.0,
+        "creativity": 0.0,
+        "edge_case": 0.0,
+        "teaching": 0.0,
+        "innovation": 0.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 0,
+      "history_count": 0
+    },
+    "memory_keeper": {
+      "metrics": {
+        "speed": 0.0,
+        "creativity": 0.0,
+        "edge_case": 0.0,
+        "teaching": 0.0,
+        "innovation": 0.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 0,
+      "history_count": 0
+    },
+    "time_navigator": {
+      "metrics": {
+        "speed": 0.0,
+        "creativity": 0.0,
+        "edge_case": 0.0,
+        "teaching": 0.0,
+        "innovation": 0.0
+      },
+      "inversion_unlocked": false,
+      "play_sessions": 0,
+      "history_count": 0
+    }
+  }
+}
