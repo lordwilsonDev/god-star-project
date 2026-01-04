@@ -4,84 +4,62 @@ __pycache__/
 *$py.class
 *.so
 .Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
 
 # Virtual environments
 venv/
-ENV/
 env/
+ENV/
 .venv
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
+# C++ compiled files
+*.dylib
+*.so
+*.o
+*.a
+core/libresonance.dylib
 
-# Logs
-*.log
-logs/
-*.out
+# Rust compiled files
+target/
+Cargo.lock
+*.rlib
 
 # Testing
 .pytest_cache/
 .coverage
 htmlcov/
+.tox/
 
-# Jupyter
-.ipynb_checkpoints
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
 
-# macOS
+# Linting
+.ruff_cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
 .DS_Store
-.AppleDouble
-.LSOverride
-Icon
-._*
 
-# Compiled C++
-*.o
-*.a
-*.dylib
-*.so
-!core/libresonance.dylib  # Keep the compiled kernel
+# Logs
+*.log
+logs/
+.sovereign/logs/
+
+# State files (user-specific)
+.sovereign/state/
+.sovereign/archive/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
 
 # Temporary files
-*.tmp
-*.temp
 tmp/
-temp/
-
-# Large model files (not in repo)
-*.gguf
-*.bin
-*.safetensors
-models/
-ollama/
-
-# User-specific data
-archive/iroh_blob_store/*
-!archive/iroh_blob_store/.gitkeep
-
-# Secrets
-.env
-*.key
-*.pem
-*.gpg
-secrets/
+*.tmp
+*.bak
