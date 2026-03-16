@@ -51,6 +51,7 @@ class GodStarProject:
             "Quantum Planner": False,
             "Sentinel Dashboard": False,
             "Meta-Programmer": False,
+            "Sovereign Love Gateway": False,
         }
     
     def boot(self):
@@ -68,6 +69,7 @@ class GodStarProject:
         self._wake_swarm()
         self._init_foresight()
         self._calibrate_meta_engine()
+        self._converge_love_gateway()
         
         # Final status
         self._display_status()
@@ -197,6 +199,23 @@ class GodStarProject:
             self.organs["Meta-Programmer"] = True
         else:
             console.print("   ℹ️ Meta-Engine offline. Code is static.")
+        
+        console.print()
+
+    def _converge_love_gateway(self):
+        """Register and activate Organ 5: Sovereign Love Gateway."""
+        console.print("[bold red]🏮 ORGAN 5: Sovereign Love Gateway[/bold red]")
+        
+        try:
+            from LoveGateway import LoveGateway
+            gateway = LoveGateway()
+            gateway.engage()
+            self.organs["Sovereign Love Gateway"] = True
+            gateway.shutdown()
+        except ImportError:
+            console.print("   ⚠️ Love Gateway not indexed. Bridging link offline.")
+        except Exception as e:
+            console.print(f"   ⚠️ Convergence Fault: {e}")
         
         console.print()
     
